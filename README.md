@@ -1,7 +1,7 @@
 # Edzii-Nku (L'œil de la pluie)
 
 ##  À propos du projet
-Développé dans le cadre du **CREATE WITH AI Hackathon** (Phase Lomé), **Edzii-Nku** est une solution innovante de résilience urbaine face aux inondations récurrentes à Lomé.
+**Edzii-Nku** est une solution innovante de résilience urbaine face aux inondations récurrentes à Lomé.
 
 ##  Le Problème
 Chaque saison des pluies, plusieurs quartiers de Lomé (Agoè, Bè, ZogbéDji, Adakpamé) subissent des inondations majeures :
@@ -19,6 +19,3 @@ Une plateforme multicanal et inclusive :
 * **Données & IA :** Traitement des flux météo, automatisation et analyse de données.
 * **Canaux d'accès :** Interface Web, Bot WhatsApp, SMS.
 
-##  L'Équipe : Les innovatrices
-* **Grace Eninam TCHASSIM** — Cheffe de Projet, Économie Internationale & Data Science.
-* **Anani Dédé Louise Sylvana** — Lead Développeur Full-Stack (Systèmes, Réseaux & Code).
